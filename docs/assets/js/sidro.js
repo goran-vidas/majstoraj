@@ -134,6 +134,30 @@
     statusBox.textContent = poruka;
   }
 
+  // [Revizija 30. 11.] Poruke provjere s poslužitelja (422) uz naziv polja iz
+  // obrasca, bez pydanticova „Value error, ” (npr. web adresa u nazivu obrta).
+  var NAZIVI_POLJA = {
+    oib: 'OIB',
+    naziv_obrta: 'Naziv obrta / tvrtke',
+    adresa_obrta: 'Adresa obrta / tvrtke',
+    mjesto_obrta: 'Poštanski broj i mjesto',
+    email: 'Poslovna e-adresa'
+  };
+
+  function porukaValidacije(tijelo) {
+    if (!tijelo || !Array.isArray(tijelo.detail)) return '';
+    return tijelo.detail.map(function (stavka) {
+      if (!stavka || typeof stavka.msg !== 'string') return '';
+      var poruka = stavka.msg.replace(/^Value error, /, '').trim();
+      var polje = Array.isArray(stavka.loc) ? stavka.loc[stavka.loc.length - 1] : '';
+      var naziv = Object.prototype.hasOwnProperty.call(NAZIVI_POLJA, polje) ? NAZIVI_POLJA[polje] : '';
+      if (polje === 'email' && /^value is not a valid email address/.test(poruka)) poruka = 'nije ispravna.';
+      if (!poruka) return '';
+      if (!naziv || poruka.toLowerCase().indexOf(naziv.toLowerCase()) === 0) return poruka;
+      return naziv + ': ' + poruka;
+    }).filter(Boolean).join(' ');
+  }
+
   forma.addEventListener('submit', function (e) {
     e.preventDefault();
     var honeypot = forma.querySelector('#fi-website');
@@ -163,7 +187,9 @@
           throw new Error('Za ovaj OIB već postoji aktivna licenca. Ako ste izgubili ključ, pišite na info@majstoraj.hr.');
         }
         if (odgovor.status === 422) {
-          throw new Error('Provjerite podatke (osobito OIB i e-adresu) pa pokušajte ponovno.');
+          return odgovor.json().catch(function () { return null; }).then(function (greske) {
+            throw new Error(porukaValidacije(greske) || 'Provjerite podatke (osobito OIB i e-adresu) pa pokušajte ponovno.');
+          });
         }
         if (!odgovor.ok) {
           throw new Error('Licencni poslužitelj trenutno nije dostupan. Pokušajte za nekoliko minuta ili pišite na info@majstoraj.hr.');
