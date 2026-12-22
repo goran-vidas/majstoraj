@@ -29,18 +29,18 @@
   <p class="page-label">Sidro · pravne informacije</p>
   <h1>Izjava o privatnosti</h1>
   <p class="meta">
-    Aplikacija Sidro · MAJSTORAJ, obrt za razvoj softvera i savjetovanje, vl. Goran Vidas · Rijeka · OIB: 73470282385<br>
-    Vrijedi od 20. studenoga 2026. Novo u ovoj verziji: mjesto podataka u verziji iz Microsoft Storea (točka 3). Isti tekst bit će u aplikaciji od verzije 0.4; do tada aplikacija prikazuje tekst od 18. studenoga 2026. Prethodne verzije: 18. studenoga 2026. (zbroj preuzimanja iz obavijesti o novoj verziji; lista zainteresiranih zatvorena), 19. listopada 2026. (sigurnosne kopije baze licenci), 16. listopada 2026. (usluge po narudžbi) i 1. listopada 2026.
+    Aplikacija Sidro · Goran Vidas · Rijeka<br>
+    Vrijedi od 28. prosinca 2026., za Sidro od verzije 0.5.0 (prethodna verzija: 20. studenoga 2026.; novo: licence se više ne prodaju, aplikacija nam ne šalje nikakve podatke, a čuvamo samo podatke o ranijim kupnjama).
   </p>
 
 <!-- Tekst je generiran iz src/sidro/core/privatnost_tekst.py (jedini izvor istine).
      Kad se tekst u aplikaciji promijeni, ovu stranicu treba ponovno generirati. -->
   <h2>1. Tko obrađuje podatke</h2>
-  <p>Voditelj obrade je MAJSTORAJ, obrt za razvoj softvera i savjetovanje, vl. Goran Vidas, Tizianova 36, 51000 Rijeka, OIB: 73470282385, MBO 99243407 („Majstoraj”, „mi”). Za sva pitanja o obradi podataka i ostvarivanje prava pišite na <strong><a href="mailto:info@majstoraj.hr">info@majstoraj.hr</a></strong>.</p>
+  <p>Voditelj obrade je Goran Vidas, Rijeka („mi”). Podatke o licencama plaćenim 2026. čuvamo kao vlasnik obrta MAJSTORAJ, preko kojeg su se licence prodavale. Za sva pitanja o obradi podataka i ostvarivanje prava pišite na <strong><a href="mailto:info@majstoraj.hr">info@majstoraj.hr</a></strong>.</p>
   <h2>2. Ukratko</h2>
   <ul>
-    <li><strong>Podaci vašeg cjenika ostaju isključivo lokalno</strong> — na vašem računalu. Nemamo im pristup i ne primamo ih, osim ako nam ih sami pošaljete ili pokažete radi usluge koju naručite (točka 4).</li>
-    <li>Obrađujemo samo podatke potrebne za prodaju i aktivaciju licence te izdavanje računa.</li>
+    <li><strong>Podaci vašeg cjenika ostaju isključivo lokalno</strong> — na vašem računalu. Nemamo im pristup i ne primamo ih.</li>
+    <li>Sidro nam ne šalje nikakve podatke. Čuvamo samo podatke o ranije plaćenim licencama i računima te poruke koje nam sami pošaljete.</li>
     <li>Podatke ne prodajemo i ne koristimo ih za oglašavanje ni profiliranje.</li>
   </ul>
   <h2>3. Podaci koji ostaju na vašem računalu</h2>
@@ -49,41 +49,39 @@
     <li><strong>Podaci o obrtu, prodajnim mjestima, artiklima, cijenama i povijesti cijena</strong> — u lokalnoj bazi podataka (mapa %LOCALAPPDATA%\Majstoraj\Sidro; u verziji iz Microsoft Storea %USERPROFILE%\Majstoraj\Sidro).</li>
     <li><strong>Sigurnosna kopija i izvoz baze</strong> — automatske kopije pri svakom pokretanju (10 najnovijih i po jedna za svaki od zadnjih 14 dana) u istoj mapi, te datoteke koje sami izvezete na mjesto koje odaberete.</li>
     <li><strong>Pristupni podaci za vaš web poslužitelj</strong> — adresa i korisničko ime u lokalnoj bazi, a lozinka ili token u zaštićenom spremištu operacijskog sustava (na Windowsu: Upravitelj vjerodajnicama), nikad u samoj bazi.</li>
-    <li><strong>Licencni zapis</strong> — OIB, naziv obrta, datum aktivacije i Ed25519 potpis, radi provjere licence bez interneta.</li>
+    <li><strong>Licencni zapis</strong>, ako ste ranije kupili licencu — OIB, naziv obrta, datum aktivacije i Ed25519 potpis. Provjerava se bez interneta.</li>
   </ul>
   <p>Izvezene cjenike objavljujete sami; pri automatskom slanju datoteke idu izravno s vašeg računala na vaš poslužitelj, bez prolaska kroz naše sustave. Deinstalacija aplikacije ne briše bazu ni sigurnosne kopije — izbrisati ih možete sami, brisanjem navedene mape.</p>
   <h2>4. Podaci koje obrađujemo i zašto</h2>
-  <p><strong>Zahtjev za licencu, plaćanje i račun.</strong> Kad zatražite licencu (u aplikaciji ili putem obrasca na web stranici), obrađujemo:</p>
+  <p><strong>Ranije plaćene licence i računi.</strong> Licence se više ne prodaju i nove zahtjeve ne primamo. O licencama plaćenim prije toga čuvamo:</p>
   <ul>
     <li>OIB, naziv, adresu i mjesto obrta ili tvrtke te e-adresu,</li>
     <li>podatke o plaćanju: iznos, poziv na broj, datum zahtjeva i datum aktivacije,</li>
-    <li>podatke licence: datum aktivacije, Ed25519 potpis i licencni ključ.</li>
+    <li>podatke licence: datum aktivacije, Ed25519 potpis i licencni ključ,</li>
+    <li>izdane račune.</li>
   </ul>
-  <p>Svrha: izdavanje podataka za uplatu (2D bar-kod), povezivanje uplate sa zahtjevom, izdavanje i dostava licence (i licencnog ključa za ručnu aktivaciju gumbom „Unesi licencni ključ ručno”), izdavanje računa i komunikacija o vašoj licenci.</p>
-  <p>Pravna osnova: izvršenje ugovora o licenci (čl. 6. st. 1. t. (b) Opće uredbe o zaštiti podataka) i, za račun i poslovne knjige, zakonska obveza (čl. 6. st. 1. t. (c)). Ovi podaci su nužni za kupnju — bez njih ne možemo izdati licencu ni račun.</p>
-  <p><strong>Provjera statusa uplate.</strong> Aplikacija i web obrazac pitaju licencni poslužitelj za status vaše uplate pomoću nasumične oznake zahtjeva, bez slanja drugih podataka. Licencni poslužitelj ne bilježi IP adrese u dnevnike.</p>
-  <p><strong>Provjera nove verzije.</strong> Pri pokretanju aplikacija s web stranice majstoraj.hr dohvaća podatak o najnovijoj verziji. Pritom ne šalje nikakve podatke o vama ni o vašem cjeniku. Web stranica smještena je na usluzi GitHub Pages (GitHub, Inc., SAD), koja pri svakom zahtjevu, kao i pri svakom posjetu stranici, bilježi tehničke podatke poput IP adrese i vremena zahtjeva, prema vlastitoj politici privatnosti. Te podatke mi ne primamo. Ako u obavijesti o novoj verziji odaberete „Preuzmi”, instalacija se preuzima s našeg poslužitelja preuzimanje.majstoraj.hr, koji vašu IP adresu ne bilježi; vodimo samo zbroj takvih preuzimanja po danu, bez ikakvih podataka o vama.</p>
-  <p><strong>Usluge po narudžbi (prijenos artikala, osobna pomoć).</strong> Ako naručite uslugu, primjerice prijenos artikala iz vašeg blagajničkog programa ili web trgovine u Sidro ili pomoć pri postavljanju, podatke nam šaljete sami (npr. izvoz artikala i cijena) ili nam ih pokazujete dijeljenjem zaslona. Obrađujemo samo ono što je potrebno za uslugu: podatke iz izvoza (nazivi, šifre, barkodovi, jedinice mjere, cijene) te ime, e-adresu i telefon osobe s kojom dogovaramo posao. Molimo da ne šaljete podatke koji nisu potrebni (npr. nabavne cijene, marže ili podatke o vašim kupcima). Svrha: izvršenje usluge koju ste naručili i komunikacija o njoj. Pravna osnova: izvršenje ugovora (čl. 6. st. 1. t. (b)). Dijeljenje zaslona ne snimamo. Te podatke ne dijelimo s trećima i ne koristimo ih ni za što drugo.</p>
+  <p>Svrha: čuvanje poslovnih knjiga i ponovna dostava licencnog ključa ili računa na zahtjev kupca. Pravna osnova: zakonska obveza (čl. 6. st. 1. t. (c) Opće uredbe o zaštiti podataka) i izvršenje ugovora o licenci (čl. 6. st. 1. t. (b)).</p>
+  <p><strong>Poruke koje nam pošaljete.</strong> Ako nam pišete, obrađujemo vašu e-adresu i sadržaj poruke samo radi odgovora (čl. 6. st. 1. t. (f), legitimni interes odgovaranja na upit).</p>
+  <p><strong>Provjera nove verzije.</strong> Pri pokretanju aplikacija s web stranice majstoraj.hr dohvaća podatak o najnovijoj verziji. Pritom ne šalje nikakve podatke o vama ni o vašem cjeniku. Web stranica smještena je na usluzi GitHub Pages (GitHub, Inc., SAD), koja pri svakom zahtjevu, kao i pri svakom posjetu stranici, bilježi tehničke podatke poput IP adrese i vremena zahtjeva, prema vlastitoj politici privatnosti. Te podatke mi ne primamo. Ako u obavijesti o novoj verziji odaberete „Preuzmi”, instalacija se preuzima s iste web stranice. Verziju iz Microsoft Storea isporučuje i nadograđuje Microsoft, prema vlastitoj izjavi o privatnosti.</p>
   <p>Ne donosimo odluke o vama isključivo automatiziranom obradom.</p>
   <h2>5. Koliko dugo čuvamo podatke</h2>
   <ul>
     <li>Podatke o plaćenoj licenci i računu čuvamo onoliko koliko propisuju porezni i računovodstveni propisi (u pravilu 11 godina).</li>
-    <li>Podatke o zahtjevu koji nije plaćen brišemo najkasnije 12 mjeseci nakon zahtjeva.</li>
-    <li>Podatke primljene za uslugu po narudžbi (izvoz, datoteka za uvoz, kontrolni izvještaj) brišemo najkasnije 30 dana nakon isporuke, osim ako se pisano drukčije dogovorimo; ponudu, dopisivanje i račun čuvamo kao poslovnu dokumentaciju.</li>
-    <li>Sigurnosne kopije baze licenci čuvamo na licencnom poslužitelju najviše 30 dana, a tjednu kopiju na šifriranom vanjskom disku najviše 8 tjedana. Podatak obrisan iz baze tako nestaje i iz kopija najkasnije istekom tih rokova.</li>
+    <li>Podatke o ranijim zahtjevima koji nisu plaćeni, i one u sigurnosnim kopijama, brišemo najkasnije 31. siječnja 2027., kad prestaje raditi i licencni poslužitelj. Do tada poslužitelj ne bilježi IP adrese.</li>
+    <li>Poruke koje nam pošaljete čuvamo koliko je potrebno za odgovor i daljnja pitanja o istoj stvari.</li>
     <li>Tehničke dnevnike web stranice vodi GitHub, prema svojoj politici privatnosti.</li>
   </ul>
   <h2>6. Kome podaci mogu biti dostupni</h2>
   <ul>
-    <li>knjigovodstvenom servisu, radi izdavanja računa i vođenja poslovnih knjiga,</li>
+    <li>knjigovodstvenom servisu, radi vođenja poslovnih knjiga,</li>
     <li>banci, u mjeri potrebnoj za platni promet,</li>
-    <li>pružatelju poslužitelja na kojem radi licencni poslužitelj (Plus Hosting Grupa d.o.o., Pula; poslužitelj u Hrvatskoj), kao izvršitelju obrade koji podatke obrađuje samo po našem nalogu,</li>
-    <li>pružatelju usluge e-pošte (Zoho Mail, podatkovni centar u Europskoj uniji), kad vam šaljemo licencni ključ, račun ili odgovor te kad od vas primamo podatke za uslugu po narudžbi,</li>
+    <li>pružatelju poslužitelja, dok licencni poslužitelj radi, najkasnije do 31. siječnja 2027. (Plus Hosting Grupa d.o.o., Pula; poslužitelj u Hrvatskoj), kao izvršitelju obrade koji podatke obrađuje samo po našem nalogu,</li>
+    <li>pružatelju usluge e-pošte (Zoho Mail, podatkovni centar u Europskoj uniji), kad nam pišete ili vam odgovaramo,</li>
     <li>nadležnim tijelima, kad to propisuje zakon.</li>
   </ul>
   <p>Podatke iz točke 4. ne prenosimo izvan Europskog gospodarskog prostora.</p>
   <h2>7. Zaštita podataka</h2>
-  <p>Veza s licencnim poslužiteljem uvijek je šifrirana (HTTPS). Pristup licencnom poslužitelju i bazi licenci imamo samo mi. Kopije baze licenci postoje samo na poslužitelju i na šifriranom vanjskom disku zaštićenom lozinkom, nikad u oblaku (Google Drive, OneDrive i sl.). Licence su kriptografski potpisane (Ed25519), pa se provjeravaju bez slanja podataka na internet.</p>
+  <p>Pristup podacima o licencama i računima imamo samo mi. Nakon gašenja licencnog poslužitelja čuvamo ih na šifriranom vanjskom disku zaštićenom lozinkom, nikad u oblaku (Google Drive, OneDrive i sl.); računi su i u našoj e-pošti i kod knjigovodstvenog servisa.</p>
   <h2>8. Vaša prava</h2>
   <p>U vezi s podacima iz točke 4. imate pravo:</p>
   <ul>
@@ -94,12 +92,12 @@
     <li>na prenosivost podataka koje ste nam dali,</li>
     <li>na prigovor obradi koja se temelji na legitimnom interesu.</li>
   </ul>
-  <p>Zahtjev pošaljite na <a href="mailto:info@majstoraj.hr">info@majstoraj.hr</a>; odgovorit ćemo najkasnije u roku od mjesec dana. Ako smatrate da podatke obrađujemo protivno propisima, možete podnijeti pritužbu Agenciji za zaštitu osobnih podataka (<a href="https://azop.hr" target="_blank" rel="noopener">azop.hr</a>).</p>
+  <p>Zahtjev pošaljite na <a href="mailto:info@majstoraj.hr">info@majstoraj.hr</a>; odgovorit ćemo najkasnije u roku od mjesec dana. Ako smatrate da podatke obrađujemo protivno propisima, možete podnijeti pritužbu Agenciji za zaštitu osobnih podataka (azop.hr).</p>
   <p>Ta se prava ne odnose na podatke iz točke 3., jer ih ne posjedujemo — njima u potpunosti upravljate vi.</p>
   <h2>9. Izmjene izjave</h2>
   <p>Izjavu možemo izmijeniti, npr. zbog promjene aplikacije ili propisa. Važeća verzija, s datumom od kojeg vrijedi, uvijek je dostupna u aplikaciji (Postavke → O aplikaciji → Izjava o privatnosti). O bitnim izmjenama obavijestit ćemo vas u aplikaciji ili e-poštom.</p>
   <h2>10. Kontakt</h2>
-  <p>MAJSTORAJ, obrt za razvoj softvera i savjetovanje, vl. Goran Vidas, Rijeka — <strong><a href="mailto:info@majstoraj.hr">info@majstoraj.hr</a></strong></p>
+  <p>Goran Vidas, Rijeka — <strong><a href="mailto:info@majstoraj.hr">info@majstoraj.hr</a></strong></p>
 
   <p class="doc-links">Vidi i: <a href="/stranice/sidro-uvjeti.html">Uvjeti korištenja — Sidro</a> · <a href="/stranice/privatnost.html">Politika privatnosti web stranice</a></p>
 
