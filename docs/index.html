@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAJSTORAJ — Sidro i drugi programi za obrte i male tvrtke</title>
-<meta name="description" content="Sidro: cjenik i bazna cijena po pravilniku NN 132/2026, besplatno do 10 artikala. Iz Microsoft Storea ili kao instalacija, bez pretplate.">
-<meta property="og:title" content="MAJSTORAJ — Sidro i drugi programi">
-<meta property="og:description" content="Sidro: cjenik i bazna cijena po pravilniku NN 132/2026, besplatno do 10 artikala. Iz Microsoft Storea ili kao instalacija, bez pretplate.">
+<title>MAJSTORAJ — besplatni programi za obrte i male tvrtke</title>
+<meta name="description" content="Sidro: cjenik i bazna cijena po pravilniku NN 132/2026, besplatno do 10 artikala. Instalacijski program za Windows, bez pretplate.">
+<meta property="og:title" content="MAJSTORAJ — besplatni programi">
+<meta property="og:description" content="Sidro: cjenik i bazna cijena po pravilniku NN 132/2026, besplatno do 10 artikala. Instalacijski program za Windows, bez pretplate.">
 <meta property="og:url" content="https://majstoraj.hr/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#F8F6F2">
@@ -20,25 +20,17 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "MAJSTORAJ",
-  "description": "Obrt za razvoj softvera i savjetovanje: desktop aplikacije za obrte i male tvrtke (Sidro, Smjena) i EA License Kit.",
+  "@type": "Person",
+  "name": "Goran Vidas",
   "url": "https://majstoraj.hr/",
-  "email": "info@majstoraj.hr",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Tizianova 36",
-    "addressLocality": "Rijeka",
-    "postalCode": "51000",
-    "addressCountry": "HR"
-  }
+  "email": "info@majstoraj.hr"
 }
 </script>
 <script>
 // Stari odjeljci naslovnice (prije podjele 19. 11. 2026.) su na podstranicama.
 (function () {
   var mapa = {
-    paketi: '/#usluge', kako: '/#usluge', problemi: '/#usluge', 'po-mjeri': '/#usluge',
+    paketi: '/', kako: '/', problemi: '/', 'po-mjeri': '/', usluge: '/',
     omeni: '/stranice/o-meni.html'
   };
   var h = location.hash.slice(1);
@@ -97,7 +89,6 @@
   .kanal-sitno { display: block; font-size: 0.86rem; color: var(--night-muted); line-height: 1.4; }
   /* ── NASLOVNICA (2026-11-19) ───────────────────────────────── */
   #aplikacije { padding-top: clamp(3rem, 6vw, 4.5rem); }
-  .po-mjeri .cinjenice { margin: 0 0 1.5rem; }
 </style>
 </head>
 <body>
@@ -107,7 +98,6 @@
   <a class="logo" href="/" aria-label="MAJSTORAJ, naslovnica">MAJSTOR<span>AJ</span></a>
   <div class="nav-links">
     <a href="/stranice/sidro.html">Sidro</a>
-    <a href="/stranice/smjena.html">Smjena</a>
     <a href="/stranice/o-meni.html">O meni</a>
     <a class="nav-cta" href="/#kontakt">Kontakt</a>
   </div>
@@ -118,18 +108,17 @@
 <!-- UVOD -->
 <header class="omot uvod">
   <div>
-    <h1>Programi za obrte i male tvrtke.</h1>
+    <h1>Besplatni programi za obrte i male tvrtke.</h1>
     <p class="uvod-lead">
-      Aplikacije koje samo instalirate, iz Microsoft Storea ili kao instalacijski program.
-      Bez pretplate, a podaci ostaju na vašem računalu.
+      Aplikacije koje samo instalirate, bez pretplate i bez registracije.
+      Podaci ostaju na vašem računalu.
     </p>
     <div class="uvod-gumbi">
       <a class="btn-primary" href="/stranice/sidro.html">Sidro: cjenik po pravilniku</a>
-      <a class="btn-ghost" href="https://apps.microsoft.com/detail/9PCD7MLM1WKN">Sidro u Microsoft Storeu</a>
     </div>
     <ul class="cinjenice">
-      <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Obrt iz Rijeke</li>
-      <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Plaćate jednom, bez pretplate</li>
+      <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Iz Rijeke</li>
+      <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Besplatno, bez pretplate</li>
       <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Pitanja e-poštom, izravno autoru</li>
     </ul>
   </div>
@@ -164,40 +153,10 @@
         </p>
         <div class="uvod-gumbi">
           <a class="btn-primary" href="/stranice/sidro.html">Više o Sidru</a>
-          <a class="btn-secondary" href="https://apps.microsoft.com/detail/9PCD7MLM1WKN">Microsoft Store</a>
         </div>
       </div>
     </article>
-
-    <div class="u-pripremi">
-      <article class="aplikacija" id="smjena-proizvod">
-        <p class="status">U pripremi</p>
-        <h3>Smjena</h3>
-        <p>Raspored smjena za ugostiteljstvo i male obrte, s provjerom zakonskog odmora.</p>
-        <a class="btn-secondary" href="/stranice/smjena.html">Više o Smjeni</a>
-      </article>
-      <article class="aplikacija" id="ea-kit">
-        <p class="status">Dostupno</p>
-        <h3>EA License Kit</h3>
-        <p>Licenciranje za MetaTrader expert advisore: ključ vezan uz trgovački račun, na vašem serveru.</p>
-        <a class="btn-secondary" href="/stranice/ea-license-kit.html">Više o EA License Kitu</a>
-      </article>
-    </div>
   </div>
-</section>
-
-<!-- USLUGE -->
-<section id="usluge" class="po-mjeri">
-  <h2>Usluge obrta</h2>
-  <p class="section-intro">
-    Uz gotove aplikacije obrt MAJSTORAJ obavlja i:
-  </p>
-  <ul class="cinjenice">
-    <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Razvoj softvera i dorade postojećih programa</li>
-    <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Obradu i prijenos podataka</li>
-    <li><svg class="ikona" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Računalno savjetovanje i poduku za korištenje aplikacija</li>
-  </ul>
-  <p>Za više informacija pišite na <a href="mailto:info@majstoraj.hr">info@majstoraj.hr</a>. Opseg i uvjete dogovaramo od slučaja do slučaja.</p>
 </section>
 
 <!-- KONTAKT -->
@@ -206,7 +165,7 @@
     <div>
       <h2>Kontakt</h2>
       <p class="section-intro">
-        Pišite e-poštom. Obrt je druga djelatnost, pa odgovaram čim stignem.
+        Pišite e-poštom. Odgovaram kad stignem, a odgovor nije zajamčen.
       </p>
     </div>
     <ul class="kanali">
@@ -226,13 +185,10 @@
   <span class="footer-logo">MAJSTOR<span>AJ</span></span>
   <nav class="footer-veze" aria-label="Ostale stranice">
     <a href="/stranice/sidro.html">Sidro</a>
-    <a href="/stranice/smjena.html">Smjena</a>
     <a href="/stranice/o-meni.html">O meni</a>
-    <a href="/stranice/ea-license-kit.html">EA License Kit</a>
     <a href="/stranice/privatnost.html">Politika privatnosti</a>
   </nav>
-  <span class="footer-copy">© 2026 MAJSTORAJ, obrt za razvoj softvera i savjetovanje, vl. Goran Vidas · Tizianova 36, Rijeka · OIB: 73470282385 · Obrtni registar, MBO 99243407</span>
-  <p class="b2b-disclaimer">Usluge i softverska rješenja pružamo isključivo poslovnim subjektima (B2B — tvrtkama, obrtima, OPG-ovima, slobodnim zanimanjima i udrugama). Ne pružamo usluge fizičkim osobama / potrošačima.</p>
+  <span class="footer-copy">© 2026 Goran Vidas · info@majstoraj.hr</span>
 </footer>
 
 <script>
